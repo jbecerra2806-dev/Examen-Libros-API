@@ -1,0 +1,105 @@
+{
+	"info": {
+		"_postman_id": "8b5c4d2e-1f4a-4a5b-9c8d-7e6f5a4b3c2d",
+		"name": "Libros API Collection",
+		"description": "Colección para probar los endpoints de la Biblioteca Virtual",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Listar Libros (Paginado/Búsqueda)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5169/api/Libros?search=&pageNumber=1&pageSize=5",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5169",
+					"path": [
+						"api",
+						"Libros"
+					],
+					"query": [
+						{ "key": "search", "value": "" },
+						{ "key": "pageNumber", "value": "1" },
+						{ "key": "pageSize", "value": "5" }
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Obtener Libro por ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5169/api/Libros/1",
+					"protocol": "http",
+					"host": [ "localhost" ],
+					"port": "5169",
+					"path": [ "api", "Libros", "1" ]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Crear Libro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nombre\": \"perros hambrientos\",\n    \"autor\": \"Ciro Alegria\",\n    \"editorial\": \"Limabook\",\n    \"anio\": 1988,\n    \"genero\": \"Obra\",\n    \"cantidadPaginas\": 208\n}",
+					"options": { "raw": { "language": "json" } }
+				},
+				"url": {
+					"raw": "http://localhost:5169/api/Libros",
+					"protocol": "http",
+					"host": [ "localhost" ],
+					"port": "5169",
+					"path": [ "api", "Libros" ]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Actualizar Libro",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"nombre\": \"perros hambrientos\",\n    \"autor\": \"Ciro Alegria\",\n    \"editorial\": \"Limabook\",\n    \"anio\": 2024,\n    \"genero\": \"Obra\",\n    \"cantidadPaginas\": 300\n}",
+					"options": { "raw": { "language": "json" } }
+				},
+				"url": {
+					"raw": "http://localhost:5169/api/Libros/1",
+					"protocol": "http",
+					"host": [ "localhost" ],
+					"port": "5169",
+					"path": [ "api", "Libros", "1" ]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar Libro",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5169/api/Libros/1",
+					"protocol": "http",
+					"host": [ "localhost" ],
+					"port": "5169",
+					"path": [ "api", "Libros", "1" ]
+				}
+			},
+			"response": []
+		}
+	]
+}
